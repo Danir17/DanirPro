@@ -47,6 +47,6 @@ window.MoonlightPages.auth = `
     <p class="err" id="regErr"></p>
   </form>
 
-  <p class="hint" style="margin-top:16px">Демо-режим: введите любые данные для входа</p>
+  <p class="hint" style="margin-top:16px"></p>
 </div>
 `;
